@@ -1,25 +1,48 @@
-# FieldLab Pro
+# FieldLab Pro 3.4.0
 
-Windows용 2D·3D 전자기장 시뮬레이터입니다. 도체와 유전체를 배치하고 여러 파장의 빛을 동시에 쏜 뒤, 원하는 위치의 전기장과 자기장을 복소수로 확인할 수 있습니다.
+Windows용 2D·3D 전자기장 시뮬레이터입니다. 도체와 유전체를 배치하고 여러 파장의 빛을 동시에 입사시킨 뒤, 원하는 위치의 전기장과 자기장을 복소수로 확인할 수 있습니다.
 
-**[Windows 설치 파일 다운로드](https://github.com/gamja-a11y/FieldLab/releases/download/v3.3.0/FieldLab-Pro-Setup-3.3.0.exe)** · [예제 11개](https://github.com/gamja-a11y/FieldLab/releases/download/v3.3.0/FieldLab-Examples-3.3.0.zip) · [한국어 사용 설명서](FieldLab_Guide_KO.txt) · [SHA-256](https://github.com/gamja-a11y/FieldLab/releases/download/v3.3.0/SHA256SUMS.txt)
+**[Windows 설치 파일 다운로드](https://github.com/gamja-a11y/FieldLab/releases/download/v3.4.0/FieldLab-Pro-Setup-3.4.0.exe)** · [예제 ZIP](https://github.com/gamja-a11y/FieldLab/releases/download/v3.4.0/FieldLab-Examples-3.4.0.zip) · [한국어 사용 설명서](FieldLab_Guide_KO.txt) · [SHA-256](https://github.com/gamja-a11y/FieldLab/releases/download/v3.4.0/SHA256SUMS.txt)
 
-버전 3.3.0 · Windows 10/11 x64 · .NET Framework 4.5 이상 · 한국어
+Windows 10/11 x64 · .NET Framework 4.5 이상 · 한국어
 
-## 처음 실행하기
+## 3.3에서 업데이트하기
 
-1. 기존 FieldLab을 종료하고 위의 설치 파일을 실행합니다. 현재 사용자 계정에 설치되며, 이전 버전이 있으면 같은 경로에 업데이트됩니다. 설치 파일에는 디지털 서명이 없습니다.
-2. FieldLab을 실행한 후 **F9**를 눌러 3D CAD를 엽니다.
-3. **예제 → 회전 결정과 링**을 선택하고 **F5**로 계산을 등록합니다.
-4. **F10**으로 대기열을 열고 완료된 결과를 두 번 클릭합니다. 532 nm와 650 nm를 번갈아 선택하고 지도를 클릭하면 해당 셀의 복소장이 표시됩니다.
+작업을 저장하고 FieldLab을 완전히 종료한 뒤 위 설치 파일을 실행하세요. 기존 3.3을 삭제할 필요 없이 같은 사용자 계정의 같은 폴더에 설치됩니다. 설치 파일에는 디지털 서명이 없습니다.
+
+기존 설계를 3.3에서도 계속 쓰려면 원본을 보관하고 **다른 이름으로 저장**하세요. 새 마스크가 들어간 설계는 3.4.0에서 여세요.
+
+[3.4.0 업데이트 내역](https://github.com/gamja-a11y/FieldLab/releases/tag/v3.4.0) · [이전 버전 3.3.0](https://github.com/gamja-a11y/FieldLab/releases/tag/v3.3.0) · [3.3 사용 설명서](https://github.com/gamja-a11y/FieldLab/blob/v3.3.0/FieldLab_Guide_KO.txt)
+
+## 3.4의 새 기능
+
+- **외부 구조 가져오기** · 2D 화면에서 **Ctrl+I**로 CSV, TXT, NumPy NPY 또는 PNG를 엽니다. 재료 번호나 색상별로 최대 24개 값을 구분합니다. 픽셀 간격을 nm로 입력하고 축 방향과 격자가 놓치는 픽셀을 확인하세요. **F9**에서 두께를 주어 3D로 돌출할 수 있습니다.
+- **광학 자료 검색** · **Ctrl+M**에서 [refractiveindex.info](https://refractiveindex.info/)의 광학 데이터 3,413건을 검색합니다. 한 물질에 여러 자료가 있으므로 저자와 유효 파장 범위를 확인하세요. 계산에는 기준 파장에서 정한 물성을 사용합니다. 다파장 계산에서도 파장별 분산은 반영되지 않습니다.
+- **내 재료** · 원하는 이름으로 상대 유전율 εr, 상대 투자율 μr, 전도도 σ 또는 굴절률 n과 소광계수 κ를 입력해 저장합니다. 3D에서도 선택한 입체에 등방성 재료를 적용할 수 있습니다. **2D 창**을 누르면 원래 작업 화면으로 돌아갑니다.
+
+## 이중 슬릿으로 시작하기
+
+1. 주 화면 왼쪽 위의 예제 목록에서 **3.4 · 마스크와 내 재료**를 선택합니다.
+2. **F5**로 계산하고 **진폭** 또는 **위상**을 선택합니다. **측정 도구(1)**로 지도를 클릭하면 해당 위치의 복소장을 확인할 수 있습니다.
+3. **선택 도구(2)**로 위쪽 슬릿 앞의 유전체를 클릭합니다. **Ctrl+M → + 내 재료**에서 물성을 바꾸고 다시 계산해 두 결과를 비교하세요.
+
+![이중 슬릿을 통과한 전기장의 진폭 분포와 선택 지점의 복소장](docs/FieldLab-Pro-3.4.0.png)
+
+예제 ZIP의 `Slits.csv`와 `Slits.npy`에는 같은 구조가 들어 있습니다. 가져올 때 X·Y 간격을 각각 50 nm로 지정하고 0은 무시, 1은 완전도체, 2는 εr = 2.25인 무손실 유전체로 설정하세요. `Slits.fieldlab`은 완성된 2D 설계, `Slits.flx`는 계산 결과, `Slits.fl3d`는 3D 설계입니다. 자세한 설정은 `QuickStart_KO.txt`에서 확인할 수 있습니다.
+
+## 3D에서 두 파장 비교하기
+
+1. **F9**를 눌러 3D CAD를 엽니다.
+2. **예제 → 회전 결정과 링**을 선택하고 **F5**로 계산을 등록합니다.
+3. **F10**으로 대기열을 열고 완료된 결과를 두 번 클릭합니다. 532 nm와 650 nm를 번갈아 선택하고 지도를 클릭하면 해당 셀의 복소장이 표시됩니다.
 
 ![회전 결정과 도체 링에 532 nm와 650 nm를 함께 입사시킨 3D 계산 결과](docs/FieldLab-Pro-3.3.0.png)
 
 위 그림은 각 축의 격자 수를 두 배로 늘린 146 × 98 × 74셀 예제입니다. 두 파장 지도의 색 범위는 서로 다릅니다.
 
-## 예제 고르기
+## 3.3 예제 11개
 
-예제 ZIP을 먼저 압축 해제하세요. 2D 설계는 주 화면에서, 3D 설계는 F9 창에서 엽니다.
+예제 ZIP의 `FieldLab-Examples-3.3.0` 폴더를 여세요. 2D 설계는 주 화면에서, 3D 설계는 F9 창에서 엽니다.
 
 | 해 보고 싶은 실험 | 예제 파일 |
 | --- | --- |
