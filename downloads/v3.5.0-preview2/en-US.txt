@@ -1,0 +1,24 @@
+﻿FieldLab Pro 3.5.0 Preview 2  |  Quick start
+Windows 10/11 x64 · .NET Framework 4.5 or later
+
+1  Start safely
+Install the preview alongside 3.4 or extract the entire portable ZIP and open FieldLab.exe. Both preview editions share per-user settings. Keep a copy of your old project. Save new physics settings in a separate file and reopen it in this preview.
+
+2  Language
+Open the gear menu or press Ctrl+L on the main screen. Auto follows the Windows display language, with English as the fallback. Reopen any existing CAD windows and dialogs. Some advanced screens and reports still use Korean. Use decimal points for data files and lists. A single German numeric field also accepts a decimal comma.
+
+3  First simulation
+Open Examples34/Slits.fieldlab. Press F5, choose amplitude or phase, then pick a point with the probe tool (1). Ctrl+click pins a probe. The source tool stays active. Click empty space to move source 1 or Shift+click to add another source. Use select (2) to edit shapes. Use F6 for wavelength studies.
+Import a 2D CSV, NPY or PNG with Ctrl+I. Check the pixel pitch and label mapping. Use Ctrl+M to look up an optical record or save a material with a name and εr, μr, σ (S/m) or n and κ. Check the author and wavelength range. A lookup gives properties at the reference wavelength. It does not fit dispersion poles.
+
+4  3D and restart
+Press F9. Save changes as .fl3d. The 2D window button returns to your original drawing. It does not project the 3D solid. Under grid checks, choose boundary conditions. Set periodic or Bloch conditions on both ends of the axis. kL/2π ranges from −0.5 to +0.5. Use CPML with lossless isotropic media or PEC. Try dielectric interface averaging under grid and time for smooth lossless interfaces.
+Select a solid and open Drude/Lorentz under grid checks. Enter E₀ Γ Ep in eV, e.g. 0 0.15 0.6; 3.1 0.3 0.95 for synthetic test data. E₀ = 0 selects Drude. Use isotropic σ = 0, μr = 1. Avoid CPML, subpixel smoothing and nonzero Bloch phase with this option.
+Set a checkpoint interval in time steps under grid and time. Zero disables it. Rerun the same job in F10 to reuse a valid checkpoint. Check RAM and free disk space first.
+
+5  Check and remove
+Use the F5 validation item in the gear menu to write metrics.csv and raw data. The comparison uses simple analytical solutions. Pixel order may change with the mesh.  This is an unsigned preview. Check SHA256SUMS.txt. Uninstall the preview in Windows Settings. Your saved designs and profile remain.
+
+F9 → Grid menu → Research tools 01–12
+Choose 09, then Example and Run. Inspect W_per_sr at 0° and 90°. Use the column selector for the chart. Save a .flstudy file to reopen inputs and export the result table separately as CSV. 05, 06, 09, 11 and 12 use a copy of the current CAD. The other tools use dedicated models. Indices start at zero. 04 requires an ascending nm,n,k CSV and two fixed pole locations and damping rates in eV. 07 and 08 support rectangular PEC structures. 10 uses a separate 2D Ez frequency-domain model. 11 uses only z-directed nonlinear coefficients. 12 uses uniform thermal properties. Example values are synthetic.
+MIT Meep 1.29.0 passed 60 plane cases in 2D and 6 tests in 3D using 32 cells per wavelength for the 3D reference sheets. Four interface cases failed at 16. Check convergence for your own design.

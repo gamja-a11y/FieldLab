@@ -1,0 +1,24 @@
+﻿FieldLab Pro 3.5.0 Preview 2  |  Kurzanleitung
+Windows 10/11 x64 · ab .NET Framework 4.5
+
+1  Start
+Die Vorschau lässt sich parallel zu 3.4 installieren. Für die portable Ausgabe das ZIP vollständig entpacken und FieldLab.exe öffnen. Beide Vorschauausgaben verwenden dasselbe Benutzerprofil. Kopieren Sie ältere Projekte und speichern Sie neue Modelloptionen unter einem anderen Namen.
+
+2  Sprache
+Öffnen Sie das Zahnradmenü oder drücken Sie im Hauptfenster Strg+L. Die Automatik folgt der Windows-Anzeigesprache. Bei fehlender Unterstützung wird Englisch gewählt. Öffnen Sie bestehende CAD-Fenster und Dialoge erneut. Einzelne Funktionen und Berichte sind noch auf Koreanisch. Einzelne Zahlenfelder akzeptieren das Dezimalkomma. In Listen und Dateien ist ein Dezimalpunkt erforderlich.
+
+3  Erste Simulation
+Öffnen Sie Slits.fieldlab aus Examples34 und drücken Sie F5. Wählen Sie Amplitude oder Phase und klicken Sie mit der Sonde (1) auf einen Punkt. Strg+Klick fixiert ihn. Das Quellenwerkzeug bleibt aktiv. Ein Klick in einen freien Bereich verschiebt Quelle 1. Umschalt+Klick fügt eine Quelle hinzu. Mit der Auswahl (2) bearbeiten Sie Formen. F6 öffnet die Wellenlängenanalyse.
+Mit Strg+I importieren Sie zweidimensionale CSV-, NPY- oder PNG-Dateien. Prüfen Sie Pixelabstand und Materialzuordnung. Mit Strg+M suchen Sie optische Daten oder speichern eigene Materialien mit εr, μr, σ (S/m) oder n und κ. Beachten Sie Autor und Gültigkeitsbereich. Die Werte bei der Referenzwellenlänge werden nicht automatisch als Dispersionsmodell angepasst.
+
+4  3D und Fortsetzung
+Öffnen Sie den Editor mit F9. Speichern Sie Änderungen separat als .fl3d. Die Rückkehr zum 2D-Fenster zeigt die ursprüngliche Zeichnung ohne Projektion des 3D-Körpers. Setzen Sie die Randbedingungen in der Gitterprüfung. Periodische oder Bloch-Ränder müssen auf beiden Seiten einer Achse zusammenpassen. kL/2π liegt zwischen −0,5 und +0,5. CPML ist auf verlustfreie isotrope Medien und PEC beschränkt. Für glatte Grenzflächen können Sie unter Gitter und Zeit die Subpixel-Mittelung testen.
+Wählen Sie einen Körper und öffnen Sie Drude/Lorentz in der Gitterprüfung. Geben Sie E₀ Γ Ep in eV ein. Ein synthetisches Beispiel ist 0 0.15 0.6; 3.1 0.3 0.95. E₀ = 0 kennzeichnet einen Drude-Term. Verwenden Sie isotrope Materialien mit σ = 0 und μr = 1. Die Kombination mit CPML, Subpixel-Mittelung oder einer Bloch-Phase ungleich null ist eingeschränkt.
+Geben Sie das Sicherungsintervall in Zeitschritten an. Null deaktiviert es. Über F10 kann derselbe Auftrag einen gültigen Zwischenstand laden. Prüfen Sie vorher den freien Arbeits- und Festplattenspeicher.
+
+5  Prüfen und entfernen
+Die F5-Prüfung im Zahnradmenü schreibt metrics.csv und Rohdaten für den Vergleich mit einfachen analytischen Lösungen. Die Rangfolge der Detektoren kann sich mit der Auflösung ändern.  Diese Vorschau ist unsigniert. Prüfen Sie SHA256SUMS.txt. Beim Entfernen über die Windows-Einstellungen bleiben Ihre Entwürfe und Einstellungen erhalten.
+
+F9 → Gittermenü → Forschungswerkzeuge 01–12
+Wählen Sie 09, Beispiel und Berechnen. Vergleichen Sie W_per_sr bei 0° und 90°. Speichern Sie die Eingaben als .flstudy und die Ergebnisse separat als CSV. 05, 06, 09, 11 und 12 verwenden eine Kopie des CAD-Modells. Die anderen Studien nutzen eigene Modelle. Indizes beginnen bei 0. 04 erwartet aufsteigende nm,n,k und zwei feste Pole. 07 und 08 sind auf rechteckige PEC-Strukturen beschränkt. 10 nutzt ein 2D-Ez-Modell. 11 berücksichtigt die z-Komponente. 12 nutzt einheitliche thermische Eigenschaften.
+Der Vergleich mit MIT Meep 1.29.0 bestand 60 Fälle in 2D und 6 in 3D. Bei den 3D-Grenzflächen scheiterten vier Fälle mit 16 Zellen je Wellenlänge im Referenzmodell. Mit 32 bestanden alle vier. Prüfen Sie die Konvergenz Ihres Modells.

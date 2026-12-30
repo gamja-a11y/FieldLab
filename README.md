@@ -6,6 +6,16 @@ Windows용 2D·3D 전자기장 시뮬레이터입니다. 도체와 유전체를 
 
 Windows 10/11 x64 · .NET Framework 4.5 이상 · 한국어
 
+## [3.5.0 Preview 2 · 연구 도구 01–12](https://github.com/gamja-a11y/FieldLab/tree/main/downloads/v3.5.0-preview2)
+
+[Windows 설치 파일](https://github.com/gamja-a11y/FieldLab/raw/refs/heads/main/downloads/v3.5.0-preview2/FieldLab-Pro-Setup-3.5.0-preview2.exe) · [무설치 7z](https://github.com/gamja-a11y/FieldLab/raw/refs/heads/main/downloads/v3.5.0-preview2/FieldLab-Pro-Portable-3.5.0-preview2.7z) · [예제 ZIP](https://github.com/gamja-a11y/FieldLab/raw/refs/heads/main/downloads/v3.5.0-preview2/FieldLab-Examples-3.5.0-preview2.zip) · [SHA-256](https://github.com/gamja-a11y/FieldLab/raw/refs/heads/main/downloads/v3.5.0-preview2/SHA256SUMS.txt)
+
+**F9 → 격자 확인 ▾ → 연구 도구 01–12**에서 시작하세요. 처음에는 09를 선택하고 **예제 입력 → 계산**을 눌러 보세요. 쌍극자의 각도별 방사 전력을 계산합니다.
+
+- 05·06·09·11·12는 현재 CAD의 복사본을 사용할 수 있습니다. 나머지는 전용 모델입니다. 연구 입력을 `.flstudy`로 저장하고 결과를 CSV로 내보낼 수 있습니다.
+- [한국어 사용설명서](downloads/v3.5.0-preview2/FieldLab_Guide_KO.txt) · [English](downloads/v3.5.0-preview2/en-US.txt) · [日本語](downloads/v3.5.0-preview2/ja-JP.txt) · [简体中文](downloads/v3.5.0-preview2/zh-CN.txt) · [繁體中文](downloads/v3.5.0-preview2/zh-TW.txt) · [Deutsch](downloads/v3.5.0-preview2/de-DE.txt)
+- 3.4와 별도 설치되며 기존 3.5 미리보기와 설치 위치를 공유합니다. 이전 미리보기와 병행하려면 무설치본을 새 폴더에 푸세요. Windows 실기 시험과 서명, 일부 번역이 남아 있습니다. [지원 범위와 검증 결과](downloads/v3.5.0-preview2/README.md)
+
 ## [3.5.0 Preview 1 미리보기](https://github.com/gamja-a11y/FieldLab/tree/main/downloads/v3.5.0-preview1)
 
 [설치 프로그램](https://github.com/gamja-a11y/FieldLab/raw/refs/heads/main/downloads/v3.5.0-preview1/FieldLab-Pro-Setup-3.5.0-preview1.exe) · [무설치 7z](https://github.com/gamja-a11y/FieldLab/raw/refs/heads/main/downloads/v3.5.0-preview1/FieldLab-Pro-Portable-3.5.0-preview1.7z) · [예제 ZIP](https://github.com/gamja-a11y/FieldLab/raw/refs/heads/main/downloads/v3.5.0-preview1/FieldLab-Examples-3.5.0-preview1.zip) · [SHA-256](https://github.com/gamja-a11y/FieldLab/raw/refs/heads/main/downloads/v3.5.0-preview1/SHA256SUMS.txt)

@@ -1,0 +1,3 @@
+fb3a350f434a50a0e836334a102aed40d5fe6d80f2dd0cd27fd263451af58ed6  FieldLab-Pro-Setup-3.5.0-preview2.exe
+cbfa97e910e3d7e36dfa8ec795125e642fc53e2696e60474eec0a485fa74969b  FieldLab-Pro-Portable-3.5.0-preview2.7z
+63a6bc1c4513395778e76534cc195936df46704358599e4ab6d528ad414f6fd4  FieldLab-Examples-3.5.0-preview2.zip
