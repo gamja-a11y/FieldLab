@@ -6,12 +6,13 @@ Windows용 2D·3D 전자기장 시뮬레이터입니다. 도체와 유전체를 
 
 Windows 10/11 x64 · .NET Framework 4.5 이상 · 한국어
 
-## [3.5.0 Preview 1 미리보기](https://github.com/gamja-a11y/FieldLab/releases/tag/v3.5.0-preview1)
+## [3.5.0 Preview 1 미리보기](https://github.com/gamja-a11y/FieldLab/tree/main/downloads/v3.5.0-preview1)
 
-[설치 프로그램](https://github.com/gamja-a11y/FieldLab/releases/download/v3.5.0-preview1/FieldLab-Pro-Setup-3.5.0-preview1.exe) · [무설치 ZIP](https://github.com/gamja-a11y/FieldLab/releases/download/v3.5.0-preview1/FieldLab-Pro-Portable-3.5.0-preview1.zip) · [예제 ZIP](https://github.com/gamja-a11y/FieldLab/releases/download/v3.5.0-preview1/FieldLab-Examples-3.5.0-preview1.zip) · [SHA-256](https://github.com/gamja-a11y/FieldLab/releases/download/v3.5.0-preview1/SHA256SUMS.txt)
+[설치 프로그램](https://github.com/gamja-a11y/FieldLab/raw/refs/heads/main/downloads/v3.5.0-preview1/FieldLab-Pro-Setup-3.5.0-preview1.exe) · [무설치 7z](https://github.com/gamja-a11y/FieldLab/raw/refs/heads/main/downloads/v3.5.0-preview1/FieldLab-Pro-Portable-3.5.0-preview1.7z) · [예제 ZIP](https://github.com/gamja-a11y/FieldLab/raw/refs/heads/main/downloads/v3.5.0-preview1/FieldLab-Examples-3.5.0-preview1.zip) · [SHA-256](https://github.com/gamja-a11y/FieldLab/raw/refs/heads/main/downloads/v3.5.0-preview1/SHA256SUMS.txt)
 
 **[시작 안내 · Quick start](docs/3.5/README.md)** · [한국어](docs/3.5/FieldLab_Guide_KO.txt) · [English](docs/3.5/en-US.txt) · [日本語](docs/3.5/ja-JP.txt) · [简体中文](docs/3.5/zh-CN.txt) · [繁體中文](docs/3.5/zh-TW.txt) · [Deutsch](docs/3.5/de-DE.txt)
 
+- **무설치본**은 7z를 지원하는 압축 도구로 폴더 전체를 푼 뒤 FieldLab.exe를 실행하세요. 설치본과 같은 17개 파일이 들어 있습니다.
 - **Ctrl+L**로 언어를 바꿉니다. 인터넷 연결 없이 사용할 수 있으며 일부 하위 화면은 한국어로 표시됩니다.
 - **톱니바퀴 → F5 교차 검증**에서 진공, 평면 경계, 유전체 판의 계산 결과를 해석해와 비교합니다.
 - **F9**에서 면별 CPML·PEC·PMC·주기·Bloch 경계, 유전체 경계 평균화, Drude/Lorentz 항과 중간 저장을 시험할 수 있습니다. 일부 기능은 함께 사용할 수 없습니다.
