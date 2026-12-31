@@ -6,6 +6,16 @@ Windows용 2D·3D 전자기장 시뮬레이터입니다. 도체와 유전체를 
 
 Windows 10/11 x64 · .NET Framework 4.5 이상 · 한국어
 
+## [3.5.0 Preview 8 · 다중 공진 모드 분리와 자유곡면·STL 역설계](https://github.com/gamja-a11y/FieldLab/releases/tag/v3.5.0-preview8)
+
+[Windows 설치 파일](https://github.com/gamja-a11y/FieldLab/releases/download/v3.5.0-preview8/FieldLab-Pro-Setup-3.5.0-preview8.exe) · [무설치 ZIP](https://github.com/gamja-a11y/FieldLab/releases/download/v3.5.0-preview8/FieldLab-Pro-Portable-3.5.0-preview8.zip) · [예제 ZIP](https://github.com/gamja-a11y/FieldLab/releases/download/v3.5.0-preview8/FieldLab-Examples-3.5.0-preview8.zip) · [한국어 사용법](https://github.com/gamja-a11y/FieldLab/releases/download/v3.5.0-preview8/FieldLab_Guide_KO.txt) · [SHA-256](https://github.com/gamja-a11y/FieldLab/releases/download/v3.5.0-preview8/SHA256SUMS.txt) · [사용법과 검증 결과](docs/P8.md)
+
+- 07에서 공진 신호를 2–4개 감쇠 모드로 분리하고 주파수, Q, 시간 구간에 따른 변화와 격자 경고를 확인할 수 있습니다. 07-four.flstudy는 4개 모드, 07-close.flstudy는 Q가 불안정한 예제입니다.
+- 10에서 64개 제어점의 자유형 변형과 STL 꼭짓점별 이동을 함께 최적화합니다. 예제의 검출점 전기장 제곱 평균은 기본 격자에서 8.91%, 세분 격자에서 8.70% 증가했습니다.
+- 최적화한 장면은 .fl3d로, 물체별 외형은 바이너리 STL로 저장할 수 있습니다.
+
+F9 → 격자 확인 → 연구 도구 → 연구 열기에서 Examples34/Research358을 선택하세요.
+
 ## [3.5.0 Preview 7 · GPU + MPI, 3D 공진 Q와 CAD 형상 역설계](https://github.com/gamja-a11y/FieldLab/releases/tag/v3.5.0-preview7)
 
 [Windows 설치 파일](https://github.com/gamja-a11y/FieldLab/releases/download/v3.5.0-preview7/FieldLab-Pro-Setup-3.5.0-preview7.exe) · [무설치 ZIP](https://github.com/gamja-a11y/FieldLab/releases/download/v3.5.0-preview7/FieldLab-Pro-Portable-3.5.0-preview7.zip) · [예제 ZIP](https://github.com/gamja-a11y/FieldLab/releases/download/v3.5.0-preview7/FieldLab-Examples-3.5.0-preview7.zip) · [한국어 사용법](https://github.com/gamja-a11y/FieldLab/releases/download/v3.5.0-preview7/FieldLab_Guide_KO.txt) · [SHA-256](https://github.com/gamja-a11y/FieldLab/releases/download/v3.5.0-preview7/SHA256SUMS.txt) · [사용법과 검증 결과](docs/P7.md)
