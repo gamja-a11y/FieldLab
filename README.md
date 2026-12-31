@@ -6,6 +6,15 @@ Windows용 2D·3D 전자기장 시뮬레이터입니다. 도체와 유전체를 
 
 Windows 10/11 x64 · .NET Framework 4.5 이상 · 한국어
 
+## [3.5.0 Preview 9 · 공진 모드 추적과 STL 간격 검사](https://github.com/gamja-a11y/FieldLab/releases/tag/v3.5.0-preview9)
+
+[Windows 설치 파일](https://github.com/gamja-a11y/FieldLab/releases/download/v3.5.0-preview9/FieldLab-Pro-Setup-3.5.0-preview9.exe) · [무설치 ZIP](https://github.com/gamja-a11y/FieldLab/releases/download/v3.5.0-preview9/FieldLab-Pro-Portable-3.5.0-preview9.zip) · [예제 ZIP](https://github.com/gamja-a11y/FieldLab/releases/download/v3.5.0-preview9/FieldLab-Examples-3.5.0-preview9.zip) · [한국어 사용법](https://github.com/gamja-a11y/FieldLab/releases/download/v3.5.0-preview9/FieldLab_Guide_KO.txt) · [SHA-256](https://github.com/gamja-a11y/FieldLab/releases/download/v3.5.0-preview9/SHA256SUMS.txt) · [사용법과 검증 결과](docs/P9.md)
+
+- 07의 4모드 상한을 제거했습니다. 여러 검출점과 세 측정 구간을 사용해 근접 모드의 Q를 비교합니다. 07-five.flstudy에는 5개 모드, 07-grid.flstudy에는 4단계 격자 추적 예제가 있습니다.
+- 10에서 STL의 공유 모서리·꼭짓점 겹침과 물체 사이의 최소 간격을 검사합니다. 518,400개 삼각형으로 자유곡면 역설계와 STL 재입력을 시험했습니다. 기본 형상의 간격은 회전된 외접 상자로 보수적으로 검사합니다.
+
+F9 → 격자 확인 → 연구 도구 → 연구 열기에서 Examples34/Research359를 선택하세요.
+
 ## [3.5.0 Preview 8 · 다중 공진 모드 분리와 자유곡면·STL 역설계](https://github.com/gamja-a11y/FieldLab/releases/tag/v3.5.0-preview8)
 
 [Windows 설치 파일](https://github.com/gamja-a11y/FieldLab/releases/download/v3.5.0-preview8/FieldLab-Pro-Setup-3.5.0-preview8.exe) · [무설치 ZIP](https://github.com/gamja-a11y/FieldLab/releases/download/v3.5.0-preview8/FieldLab-Pro-Portable-3.5.0-preview8.zip) · [예제 ZIP](https://github.com/gamja-a11y/FieldLab/releases/download/v3.5.0-preview8/FieldLab-Examples-3.5.0-preview8.zip) · [한국어 사용법](https://github.com/gamja-a11y/FieldLab/releases/download/v3.5.0-preview8/FieldLab_Guide_KO.txt) · [SHA-256](https://github.com/gamja-a11y/FieldLab/releases/download/v3.5.0-preview8/SHA256SUMS.txt) · [사용법과 검증 결과](docs/P8.md)
