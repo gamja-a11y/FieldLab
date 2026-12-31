@@ -6,6 +6,16 @@ Windows용 2D·3D 전자기장 시뮬레이터입니다. 도체와 유전체를 
 
 Windows 10/11 x64 · .NET Framework 4.5 이상 · 한국어
 
+## [3.5.0 Preview 6 · 분산 GPU, 누설 모드와 다중 물체 역설계](https://github.com/gamja-a11y/FieldLab/releases/tag/v3.5.0-preview6)
+
+[Windows 설치 파일](https://github.com/gamja-a11y/FieldLab/releases/download/v3.5.0-preview6/FieldLab-Pro-Setup-3.5.0-preview6.exe) · [무설치 ZIP](https://github.com/gamja-a11y/FieldLab/releases/download/v3.5.0-preview6/FieldLab-Pro-Portable-3.5.0-preview6.zip) · [예제 ZIP](https://github.com/gamja-a11y/FieldLab/releases/download/v3.5.0-preview6/FieldLab-Examples-3.5.0-preview6.zip) · [한국어 사용법](https://github.com/gamja-a11y/FieldLab/releases/download/v3.5.0-preview6/FieldLab_Guide_KO.txt) · [SHA-256](https://github.com/gamja-a11y/FieldLab/releases/download/v3.5.0-preview6/SHA256SUMS.txt) · [사용법과 검증 결과](docs/P6.md)
+
+- 06에서 Drude·Lorentz 손실 매질을 GPU로 계산하고 CPU와 비교할 수 있습니다. GTX 1660 SUPER의 48×32×26 예제에서 약 6.1배 빨랐습니다. 작은 격자에서는 CPU가 더 빨랐습니다.
+- 07에서 누설 모드의 분포와 감쇠를 확인합니다. 원형 단면의 감쇠 오차는 TE 0.68%, TM 3.30%였습니다. 별도 1차원 공진기 예제에서 Q 오차는 0.048%였습니다.
+- 10에서 여러 물체의 유전율을 함께 최적화합니다. 두 물체 예제를 F9에서 재계산하자 검출 영역 전기장 제곱 평균이 기본 격자에서 15.84%, 세분 격자에서 14.23% 증가했습니다.
+
+F9 → 격자 확인 → 연구 도구 → 연구 열기에서 Examples34/Research356의 예제를 선택하세요.
+
 ## [3.5.0 Preview 5 · CPML, 개방 경계 모드와 CAD 역설계](https://github.com/gamja-a11y/FieldLab/releases/tag/v3.5.0-preview5)
 
 [Windows 설치 파일](https://github.com/gamja-a11y/FieldLab/releases/download/v3.5.0-preview5/FieldLab-Pro-Setup-3.5.0-preview5.exe) · [무설치 ZIP](https://github.com/gamja-a11y/FieldLab/releases/download/v3.5.0-preview5/FieldLab-Pro-Portable-3.5.0-preview5.zip) · [예제 ZIP](https://github.com/gamja-a11y/FieldLab/releases/download/v3.5.0-preview5/FieldLab-Examples-3.5.0-preview5.zip) · [한국어 사용법](https://github.com/gamja-a11y/FieldLab/releases/download/v3.5.0-preview5/FieldLab_Guide_KO.txt) · [SHA-256](https://github.com/gamja-a11y/FieldLab/releases/download/v3.5.0-preview5/SHA256SUMS.txt)
