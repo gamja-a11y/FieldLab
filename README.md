@@ -6,6 +6,12 @@ Windows용 2D·3D 전자기장 시뮬레이터입니다. 도체와 유전체를 
 
 Windows 10/11 x64 · .NET Framework 4.5 이상 · 한국어
 
+## [3.5.0 Preview 12 · 복소장 격자 수렴](https://github.com/gamja-a11y/FieldLab/releases/tag/v3.5.0-preview12)
+
+[Windows 설치 파일](https://github.com/gamja-a11y/FieldLab/releases/download/v3.5.0-preview12/FieldLab-Pro-Setup-3.5.0-preview12.exe) · [무설치 ZIP](https://github.com/gamja-a11y/FieldLab/releases/download/v3.5.0-preview12/FieldLab-Pro-Portable-3.5.0-preview12.zip) · [예제 ZIP](https://github.com/gamja-a11y/FieldLab/releases/download/v3.5.0-preview12/FieldLab-Examples-3.5.0-preview12.zip) · [한국어 사용법](https://github.com/gamja-a11y/FieldLab/releases/download/v3.5.0-preview12/FieldLab_Guide_KO.txt) · [SHA-256](https://github.com/gamja-a11y/FieldLab/releases/download/v3.5.0-preview12/SHA256SUMS.txt) · [사용법과 검증 결과](docs/P12.md)
+
+F6 연구실에서 **복소장 격자 수렴**을 열면 현재 2D 설계를 3~8개 해상도에서 계산합니다. 같은 위치의 Ez 또는 Hz를 비교해 진폭과 위상이 격자에 따라 얼마나 바뀌는지 확인하고 CSV와 PNG로 저장할 수 있습니다. [예제 결과 화면](docs/Grid-P12.png)
+
 ## [3.5.0 Preview 11 · PEC 공진 재검증과 비틀림 마스크 간격](https://github.com/gamja-a11y/FieldLab/releases/tag/v3.5.0-preview11)
 
 [Windows 설치 파일](https://github.com/gamja-a11y/FieldLab/releases/download/v3.5.0-preview11/FieldLab-Pro-Setup-3.5.0-preview11.exe) · [무설치 ZIP](https://github.com/gamja-a11y/FieldLab/releases/download/v3.5.0-preview11/FieldLab-Pro-Portable-3.5.0-preview11.zip) · [예제 ZIP](https://github.com/gamja-a11y/FieldLab/releases/download/v3.5.0-preview11/FieldLab-Examples-3.5.0-preview11.zip) · [한국어 사용법](https://github.com/gamja-a11y/FieldLab/releases/download/v3.5.0-preview11/FieldLab_Guide_KO.txt) · [SHA-256](https://github.com/gamja-a11y/FieldLab/releases/download/v3.5.0-preview11/SHA256SUMS.txt) · [사용법과 검증 결과](docs/P11.md)
