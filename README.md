@@ -6,6 +6,16 @@ Windows용 2D·3D 전자기장 시뮬레이터입니다. 도체와 유전체를 
 
 Windows 10/11 x64 · .NET Framework 4.5 이상 · 한국어
 
+## [3.5.0 Preview 10 · 근접 공진 Q 검증과 CAD 곡면 간격](https://github.com/gamja-a11y/FieldLab/releases/tag/v3.5.0-preview10)
+
+[Windows 설치 파일](https://github.com/gamja-a11y/FieldLab/releases/download/v3.5.0-preview10/FieldLab-Pro-Setup-3.5.0-preview10.exe) · [무설치 ZIP](https://github.com/gamja-a11y/FieldLab/releases/download/v3.5.0-preview10/FieldLab-Pro-Portable-3.5.0-preview10.zip) · [예제 ZIP](https://github.com/gamja-a11y/FieldLab/releases/download/v3.5.0-preview10/FieldLab-Examples-3.5.0-preview10.zip) · [한국어 사용법](https://github.com/gamja-a11y/FieldLab/releases/download/v3.5.0-preview10/FieldLab_Guide_KO.txt) · [SHA-256](https://github.com/gamja-a11y/FieldLab/releases/download/v3.5.0-preview10/SHA256SUMS.txt) · [사용법과 검증 결과](docs/P10.md)
+
+- 07에서 근접 모드의 Q를 해석해와 대조하고 격자를 네 단계로 세분했습니다. 3D PEC 예제의 Q 상대오차는 0.0265%, 0.0270%입니다. 측면 개구가 있는 예제는 Meep과의 차이가 0.0566%, 0.0416%였습니다.
+- Preview 9의 298.331·309.929 THz 쌍은 독립 검증에서 재현되지 않았습니다. 새 개방 예제는 같은 구조에서 광원을 바꿔 391.759·398.182 THz 쌍을 추적합니다.
+- 10에서 기본 CAD 곡면과 STL 사이 간격을 물체별로 표시하고 두 역설계 경로의 후보 검사에 적용합니다. 복합 마스크 등 외접 상자를 쓰는 경우를 표에서 구분합니다.
+
+F9 → 격자 확인 → 연구 도구 → 07 또는 10 → **＋ P10**으로 시작하세요. 3D Yee 예제는 OpenCL FP64 GPU가 필요합니다. 예제는 Examples34/Research360에 있습니다.
+
 ## [3.5.0 Preview 9 · 공진 모드 추적과 STL 간격 검사](https://github.com/gamja-a11y/FieldLab/releases/tag/v3.5.0-preview9)
 
 [Windows 설치 파일](https://github.com/gamja-a11y/FieldLab/releases/download/v3.5.0-preview9/FieldLab-Pro-Setup-3.5.0-preview9.exe) · [무설치 ZIP](https://github.com/gamja-a11y/FieldLab/releases/download/v3.5.0-preview9/FieldLab-Pro-Portable-3.5.0-preview9.zip) · [예제 ZIP](https://github.com/gamja-a11y/FieldLab/releases/download/v3.5.0-preview9/FieldLab-Examples-3.5.0-preview9.zip) · [한국어 사용법](https://github.com/gamja-a11y/FieldLab/releases/download/v3.5.0-preview9/FieldLab_Guide_KO.txt) · [SHA-256](https://github.com/gamja-a11y/FieldLab/releases/download/v3.5.0-preview9/SHA256SUMS.txt) · [사용법과 검증 결과](docs/P9.md)
