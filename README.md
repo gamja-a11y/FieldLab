@@ -6,6 +6,12 @@ Windows용 2D·3D 전자기장 시뮬레이터입니다. 도체와 유전체를 
 
 Windows 10/11 x64 · .NET Framework 4.5 이상 · 한국어
 
+## [3.5.0 Preview 13 · 기준장 오차와 수렴 차수](https://github.com/gamja-a11y/FieldLab/releases/tag/v3.5.0-preview13)
+
+[Windows 설치 파일](https://github.com/gamja-a11y/FieldLab/releases/download/v3.5.0-preview13/FieldLab-Pro-Setup-3.5.0-preview13.exe) · [무설치 ZIP](https://github.com/gamja-a11y/FieldLab/releases/download/v3.5.0-preview13/FieldLab-Pro-Portable-3.5.0-preview13.zip) · [예제 ZIP](https://github.com/gamja-a11y/FieldLab/releases/download/v3.5.0-preview13/FieldLab-Examples-3.5.0-preview13.zip) · [한국어 사용법](https://github.com/gamja-a11y/FieldLab/releases/download/v3.5.0-preview13/FieldLab_Guide_KO.txt) · [SHA-256](https://github.com/gamja-a11y/FieldLab/releases/download/v3.5.0-preview13/SHA256SUMS.txt) · [사용법과 검증 결과](docs/P13.md)
+
+F6의 **기준장 오차와 수렴 차수**에서 진공 평면파 해 또는 직접 불러온 복소장 CSV와 계산 결과를 비교하세요. 파일 잠금 때문에 실행 파일이 교체되지 않을 때 설치 목록만 새 버전으로 바뀌던 문제도 수정했습니다. [실행 화면](docs/Order-P13.png)
+
 ## [3.5.0 Preview 12 · 복소장 격자 수렴](https://github.com/gamja-a11y/FieldLab/releases/tag/v3.5.0-preview12)
 
 [Windows 설치 파일](https://github.com/gamja-a11y/FieldLab/releases/download/v3.5.0-preview12/FieldLab-Pro-Setup-3.5.0-preview12.exe) · [무설치 ZIP](https://github.com/gamja-a11y/FieldLab/releases/download/v3.5.0-preview12/FieldLab-Pro-Portable-3.5.0-preview12.zip) · [예제 ZIP](https://github.com/gamja-a11y/FieldLab/releases/download/v3.5.0-preview12/FieldLab-Examples-3.5.0-preview12.zip) · [한국어 사용법](https://github.com/gamja-a11y/FieldLab/releases/download/v3.5.0-preview12/FieldLab_Guide_KO.txt) · [SHA-256](https://github.com/gamja-a11y/FieldLab/releases/download/v3.5.0-preview12/SHA256SUMS.txt) · [사용법과 검증 결과](docs/P12.md)
