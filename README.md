@@ -6,6 +6,12 @@ Windows용 2D·3D 전자기장 시뮬레이터입니다. 도체와 유전체를 
 
 Windows 10/11 x64 · .NET Framework 4.5 이상 · 한국어
 
+## [3.5.0 Preview 11 · PEC 공진 재검증과 비틀림 마스크 간격](https://github.com/gamja-a11y/FieldLab/releases/tag/v3.5.0-preview11)
+
+[Windows 설치 파일](https://github.com/gamja-a11y/FieldLab/releases/download/v3.5.0-preview11/FieldLab-Pro-Setup-3.5.0-preview11.exe) · [무설치 ZIP](https://github.com/gamja-a11y/FieldLab/releases/download/v3.5.0-preview11/FieldLab-Pro-Portable-3.5.0-preview11.zip) · [예제 ZIP](https://github.com/gamja-a11y/FieldLab/releases/download/v3.5.0-preview11/FieldLab-Examples-3.5.0-preview11.zip) · [한국어 사용법](https://github.com/gamja-a11y/FieldLab/releases/download/v3.5.0-preview11/FieldLab_Guide_KO.txt) · [SHA-256](https://github.com/gamja-a11y/FieldLab/releases/download/v3.5.0-preview11/SHA256SUMS.txt) · [사용법과 검증 결과](docs/P11.md)
+
+기존 298·310 THz 피크를 재현하고 PEC 벽의 수치 모드를 추적했습니다. 새 격자에서 관측한 주 모드는 250.146 THz, Q 35.473입니다. 복합 마스크와 비틀린 형상의 최소 간격을 계산하고 역설계 제약에 적용할 수 있습니다.
+
 ## [3.5.0 Preview 10 · 근접 공진 Q 검증과 CAD 곡면 간격](https://github.com/gamja-a11y/FieldLab/releases/tag/v3.5.0-preview10)
 
 [Windows 설치 파일](https://github.com/gamja-a11y/FieldLab/releases/download/v3.5.0-preview10/FieldLab-Pro-Setup-3.5.0-preview10.exe) · [무설치 ZIP](https://github.com/gamja-a11y/FieldLab/releases/download/v3.5.0-preview10/FieldLab-Pro-Portable-3.5.0-preview10.zip) · [예제 ZIP](https://github.com/gamja-a11y/FieldLab/releases/download/v3.5.0-preview10/FieldLab-Examples-3.5.0-preview10.zip) · [한국어 사용법](https://github.com/gamja-a11y/FieldLab/releases/download/v3.5.0-preview10/FieldLab_Guide_KO.txt) · [SHA-256](https://github.com/gamja-a11y/FieldLab/releases/download/v3.5.0-preview10/SHA256SUMS.txt) · [사용법과 검증 결과](docs/P10.md)
