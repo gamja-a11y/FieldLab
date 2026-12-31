@@ -6,6 +6,12 @@ Windows용 2D·3D 전자기장 시뮬레이터입니다. 도체와 유전체를 
 
 Windows 10/11 x64 · .NET Framework 4.5 이상 · 한국어
 
+## [3.5.0 Preview 4 · GPU, MPI 및 전벡터 광학](https://github.com/gamja-a11y/FieldLab/releases/tag/v3.5.0-preview4)
+
+[Windows 설치 파일](https://github.com/gamja-a11y/FieldLab/releases/download/v3.5.0-preview4/FieldLab-Pro-Setup-3.5.0-preview4.exe) · [무설치 ZIP](https://github.com/gamja-a11y/FieldLab/releases/download/v3.5.0-preview4/FieldLab-Pro-Portable-3.5.0-preview4.zip) · [예제 ZIP](https://github.com/gamja-a11y/FieldLab/releases/download/v3.5.0-preview4/FieldLab-Examples-3.5.0-preview4.zip) · [한국어 사용법](https://github.com/gamja-a11y/FieldLab/releases/download/v3.5.0-preview4/FieldLab_Guide_KO.txt) · [SHA-256](https://github.com/gamja-a11y/FieldLab/releases/download/v3.5.0-preview4/SHA256SUMS.txt)
+
+**F9 → 격자 확인 → 연구 도구**에서 06·07·09·10·11 중 하나를 선택하고 **＋ P4 → 계산**을 누르세요. 06은 GPU·MPI와 CPU 비교, 07은 임의 유전체 단면의 전벡터 모드, 09는 구 산란 격자 수렴, 10은 3D 시간영역 수반법, 11은 회전 가능한 χ²·χ³ 텐서 실습입니다. [사용법·검증 결과·제한](docs/P4.md)
+
 ## [3.5.0 Preview 3 · 연구 실습 01–12](https://github.com/gamja-a11y/FieldLab/releases/tag/v3.5.0-preview3)
 
 [Windows 설치 파일](https://github.com/gamja-a11y/FieldLab/releases/download/v3.5.0-preview3/FieldLab-Pro-Setup-3.5.0-preview3.exe) · [무설치 ZIP](https://github.com/gamja-a11y/FieldLab/releases/download/v3.5.0-preview3/FieldLab-Pro-Portable-3.5.0-preview3.zip) · [예제 ZIP](https://github.com/gamja-a11y/FieldLab/releases/download/v3.5.0-preview3/FieldLab-Examples-3.5.0-preview3.zip) · [한국어 사용법](https://github.com/gamja-a11y/FieldLab/releases/download/v3.5.0-preview3/FieldLab_Guide_KO.txt) · [SHA-256](https://github.com/gamja-a11y/FieldLab/releases/download/v3.5.0-preview3/SHA256SUMS.txt)
