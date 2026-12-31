@@ -6,6 +6,12 @@ Windows용 2D·3D 전자기장 시뮬레이터입니다. 도체와 유전체를 
 
 Windows 10/11 x64 · .NET Framework 4.5 이상 · 한국어
 
+## [3.5.0 Preview 5 · CPML, 개방 경계 모드와 CAD 역설계](https://github.com/gamja-a11y/FieldLab/releases/tag/v3.5.0-preview5)
+
+[Windows 설치 파일](https://github.com/gamja-a11y/FieldLab/releases/download/v3.5.0-preview5/FieldLab-Pro-Setup-3.5.0-preview5.exe) · [무설치 ZIP](https://github.com/gamja-a11y/FieldLab/releases/download/v3.5.0-preview5/FieldLab-Pro-Portable-3.5.0-preview5.zip) · [예제 ZIP](https://github.com/gamja-a11y/FieldLab/releases/download/v3.5.0-preview5/FieldLab-Examples-3.5.0-preview5.zip) · [한국어 사용법](https://github.com/gamja-a11y/FieldLab/releases/download/v3.5.0-preview5/FieldLab_Guide_KO.txt) · [SHA-256](https://github.com/gamja-a11y/FieldLab/releases/download/v3.5.0-preview5/SHA256SUMS.txt)
+
+**F9 → 격자 확인 → 연구 도구**에서 06·07·10을 선택하고 **＋ P5**로 예제를 열거나 **P5 CAD**로 현재 설계를 가져오세요. GPU·MPI의 CPML 및 전도성 손실, 개방 경계 유도 모드, CAD 물체별 3D 역설계를 추가했습니다. MPI는 한 PC에서만 검증했으며 여러 PC 간 실행은 미검증입니다. [사용법·검증 결과·제한](docs/P5.md)
+
 ## [3.5.0 Preview 4 · GPU, MPI 및 전벡터 광학](https://github.com/gamja-a11y/FieldLab/releases/tag/v3.5.0-preview4)
 
 [Windows 설치 파일](https://github.com/gamja-a11y/FieldLab/releases/download/v3.5.0-preview4/FieldLab-Pro-Setup-3.5.0-preview4.exe) · [무설치 ZIP](https://github.com/gamja-a11y/FieldLab/releases/download/v3.5.0-preview4/FieldLab-Pro-Portable-3.5.0-preview4.zip) · [예제 ZIP](https://github.com/gamja-a11y/FieldLab/releases/download/v3.5.0-preview4/FieldLab-Examples-3.5.0-preview4.zip) · [한국어 사용법](https://github.com/gamja-a11y/FieldLab/releases/download/v3.5.0-preview4/FieldLab_Guide_KO.txt) · [SHA-256](https://github.com/gamja-a11y/FieldLab/releases/download/v3.5.0-preview4/SHA256SUMS.txt)
