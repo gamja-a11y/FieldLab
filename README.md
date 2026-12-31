@@ -6,6 +6,12 @@ Windows용 2D·3D 전자기장 시뮬레이터입니다. 도체와 유전체를 
 
 Windows 10/11 x64 · .NET Framework 4.5 이상 · 한국어
 
+## [3.5.0 Preview 3 · 연구 실습 01–12](https://github.com/gamja-a11y/FieldLab/releases/tag/v3.5.0-preview3)
+
+[Windows 설치 파일](https://github.com/gamja-a11y/FieldLab/releases/download/v3.5.0-preview3/FieldLab-Pro-Setup-3.5.0-preview3.exe) · [무설치 ZIP](https://github.com/gamja-a11y/FieldLab/releases/download/v3.5.0-preview3/FieldLab-Pro-Portable-3.5.0-preview3.zip) · [예제 ZIP](https://github.com/gamja-a11y/FieldLab/releases/download/v3.5.0-preview3/FieldLab-Examples-3.5.0-preview3.zip) · [한국어 사용법](https://github.com/gamja-a11y/FieldLab/releases/download/v3.5.0-preview3/FieldLab_Guide_KO.txt) · [SHA-256](https://github.com/gamja-a11y/FieldLab/releases/download/v3.5.0-preview3/SHA256SUMS.txt)
+
+**F9 → 격자 확인 → 연구 도구 → 예제 → ＋ P3**에서 12개 확장 실습을 열 수 있습니다. 한 셀 두께의 완전도체 판을 통과하던 신호를 수정했습니다. 금의 광학 물성 피팅, 회절 효율, 부분 저장과 복구, T자 분기 S 행렬, Mie 비교와 두 파장 역설계를 추가했습니다. F11 홀로그래피도 사용할 수 있습니다. [사용법과 검증 한계](docs/P3.md)
+
 ## [3.5.0 Preview 2 HF1 · 컴퓨터 홀로그래피](https://github.com/gamja-a11y/FieldLab/releases/tag/v3.5.0-preview2-hf1)
 
 [Windows 설치 파일](https://github.com/gamja-a11y/FieldLab/releases/download/v3.5.0-preview2-hf1/FieldLab-Pro-Setup-3.5.0-preview2-hf1.exe) · [무설치 ZIP](https://github.com/gamja-a11y/FieldLab/releases/download/v3.5.0-preview2-hf1/FieldLab-Pro-Portable-3.5.0-preview2-hf1.zip) · [예제 ZIP](https://github.com/gamja-a11y/FieldLab/releases/download/v3.5.0-preview2-hf1/FieldLab-Examples-3.5.0-preview2-hf1.zip) · [한국어 사용법](https://github.com/gamja-a11y/FieldLab/releases/download/v3.5.0-preview2-hf1/FieldLab_Guide_KO.txt) · [SHA-256](https://github.com/gamja-a11y/FieldLab/releases/download/v3.5.0-preview2-hf1/SHA256SUMS.txt)
