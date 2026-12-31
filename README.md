@@ -6,6 +6,16 @@ Windows용 2D·3D 전자기장 시뮬레이터입니다. 도체와 유전체를 
 
 Windows 10/11 x64 · .NET Framework 4.5 이상 · 한국어
 
+## [3.5.0 Preview 7 · GPU + MPI, 3D 공진 Q와 CAD 형상 역설계](https://github.com/gamja-a11y/FieldLab/releases/tag/v3.5.0-preview7)
+
+[Windows 설치 파일](https://github.com/gamja-a11y/FieldLab/releases/download/v3.5.0-preview7/FieldLab-Pro-Setup-3.5.0-preview7.exe) · [무설치 ZIP](https://github.com/gamja-a11y/FieldLab/releases/download/v3.5.0-preview7/FieldLab-Pro-Portable-3.5.0-preview7.zip) · [예제 ZIP](https://github.com/gamja-a11y/FieldLab/releases/download/v3.5.0-preview7/FieldLab-Examples-3.5.0-preview7.zip) · [한국어 사용법](https://github.com/gamja-a11y/FieldLab/releases/download/v3.5.0-preview7/FieldLab_Guide_KO.txt) · [SHA-256](https://github.com/gamja-a11y/FieldLab/releases/download/v3.5.0-preview7/SHA256SUMS.txt) · [사용법과 검증 결과](docs/P7.md)
+
+- 06에서 분산 손실 매질을 OpenCL GPU와 MS-MPI로 함께 계산합니다. 단일 PC에서 2·3·4·8개 프로세스로 CPU와 비교했습니다. 여러 물리 노드는 아직 검증하지 않았습니다.
+- 07에서 3D CAD 공진기의 광원을 끈 뒤 남는 신호로 지배적인 모드의 Q를 추정합니다. 측정 구간에 따른 Q 변화와 적합 오차를 함께 확인하세요.
+- 10에서 여러 물체의 위치·크기·회전·형상 계수를 함께 최적화합니다. 세 물체 예제의 검출점 전기장 제곱 평균은 기본 격자에서 37.84%, 세분 격자에서 8.64% 증가했습니다.
+
+F9 → 격자 확인 → 연구 도구 → 연구 열기에서 Examples34/Research357을 선택하세요. GPU + MPI에는 FP64 OpenCL과 Microsoft MPI 런타임이 필요합니다.
+
 ## [3.5.0 Preview 6 · 분산 GPU, 누설 모드와 다중 물체 역설계](https://github.com/gamja-a11y/FieldLab/releases/tag/v3.5.0-preview6)
 
 [Windows 설치 파일](https://github.com/gamja-a11y/FieldLab/releases/download/v3.5.0-preview6/FieldLab-Pro-Setup-3.5.0-preview6.exe) · [무설치 ZIP](https://github.com/gamja-a11y/FieldLab/releases/download/v3.5.0-preview6/FieldLab-Pro-Portable-3.5.0-preview6.zip) · [예제 ZIP](https://github.com/gamja-a11y/FieldLab/releases/download/v3.5.0-preview6/FieldLab-Examples-3.5.0-preview6.zip) · [한국어 사용법](https://github.com/gamja-a11y/FieldLab/releases/download/v3.5.0-preview6/FieldLab_Guide_KO.txt) · [SHA-256](https://github.com/gamja-a11y/FieldLab/releases/download/v3.5.0-preview6/SHA256SUMS.txt) · [사용법과 검증 결과](docs/P6.md)
