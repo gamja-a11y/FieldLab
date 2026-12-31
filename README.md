@@ -6,6 +6,12 @@ Windows용 2D·3D 전자기장 시뮬레이터입니다. 도체와 유전체를 
 
 Windows 10/11 x64 · .NET Framework 4.5 이상 · 한국어
 
+## [3.5.0 Preview 2 HF1 · 컴퓨터 홀로그래피](https://github.com/gamja-a11y/FieldLab/releases/tag/v3.5.0-preview2-hf1)
+
+[Windows 설치 파일](https://github.com/gamja-a11y/FieldLab/releases/download/v3.5.0-preview2-hf1/FieldLab-Pro-Setup-3.5.0-preview2-hf1.exe) · [무설치 ZIP](https://github.com/gamja-a11y/FieldLab/releases/download/v3.5.0-preview2-hf1/FieldLab-Pro-Portable-3.5.0-preview2-hf1.zip) · [예제 ZIP](https://github.com/gamja-a11y/FieldLab/releases/download/v3.5.0-preview2-hf1/FieldLab-Examples-3.5.0-preview2-hf1.zip) · [한국어 사용법](https://github.com/gamja-a11y/FieldLab/releases/download/v3.5.0-preview2-hf1/FieldLab_Guide_KO.txt) · [SHA-256](https://github.com/gamja-a11y/FieldLab/releases/download/v3.5.0-preview2-hf1/SHA256SUMS.txt)
+
+**F11**을 눌러 532 nm 나선형 물체파나 이미지로 홀로그램을 만들고, 재생광을 바꿔 복원 세기와 위상을 비교하세요. F9의 완전도체 계산을 수정하고 평면파 산란 및 열 피드백 수렴 지표를 추가했습니다. [실습과 검증 범위](docs/HF1.md)
+
 ## [3.5.0 Preview 2 · 연구 도구 01–12](https://github.com/gamja-a11y/FieldLab/tree/main/downloads/v3.5.0-preview2)
 
 [Windows 설치 파일](https://github.com/gamja-a11y/FieldLab/raw/refs/heads/main/downloads/v3.5.0-preview2/FieldLab-Pro-Setup-3.5.0-preview2.exe) · [무설치 7z](https://github.com/gamja-a11y/FieldLab/raw/refs/heads/main/downloads/v3.5.0-preview2/FieldLab-Pro-Portable-3.5.0-preview2.7z) · [예제 ZIP](https://github.com/gamja-a11y/FieldLab/raw/refs/heads/main/downloads/v3.5.0-preview2/FieldLab-Examples-3.5.0-preview2.zip) · [SHA-256](https://github.com/gamja-a11y/FieldLab/raw/refs/heads/main/downloads/v3.5.0-preview2/SHA256SUMS.txt)
