@@ -6,6 +6,12 @@ Windows용 2D·3D 전자기장 시뮬레이터입니다. 도체와 유전체를 
 
 Windows 10/11 x64 · .NET Framework 4.5 이상 · 한국어
 
+## [3.5.0 Preview 14 · 고해상도 수렴 시험과 기준장 오차 범위](https://github.com/gamja-a11y/FieldLab/releases/tag/v3.5.0-preview14)
+
+[Windows 설치 파일](https://github.com/gamja-a11y/FieldLab/releases/download/v3.5.0-preview14/FieldLab-Pro-Setup-3.5.0-preview14.exe) · [무설치 ZIP](https://github.com/gamja-a11y/FieldLab/releases/download/v3.5.0-preview14/FieldLab-Pro-Portable-3.5.0-preview14.zip) · [예제 ZIP](https://github.com/gamja-a11y/FieldLab/releases/download/v3.5.0-preview14/FieldLab-Examples-3.5.0-preview14.zip) · [한국어 사용법](https://github.com/gamja-a11y/FieldLab/releases/download/v3.5.0-preview14/FieldLab_Guide_KO.txt) · [SHA-256](https://github.com/gamja-a11y/FieldLab/releases/download/v3.5.0-preview14/SHA256SUMS.txt) · [사용법과 검증 결과](docs/P14.md)
+
+F6에서 최대 100 PPW로 진공 평면파 또는 2D 설계를 비교할 수 있습니다. 기준장 CSV에 점별 오차 한계를 넣으면 절대 RMS와 관측 차수의 범위도 확인할 수 있습니다. [검증 예제 그래프](docs/Bounds-P14.png)
+
 ## [3.5.0 Preview 13 · 기준장 오차와 수렴 차수](https://github.com/gamja-a11y/FieldLab/releases/tag/v3.5.0-preview13)
 
 [Windows 설치 파일](https://github.com/gamja-a11y/FieldLab/releases/download/v3.5.0-preview13/FieldLab-Pro-Setup-3.5.0-preview13.exe) · [무설치 ZIP](https://github.com/gamja-a11y/FieldLab/releases/download/v3.5.0-preview13/FieldLab-Pro-Portable-3.5.0-preview13.zip) · [예제 ZIP](https://github.com/gamja-a11y/FieldLab/releases/download/v3.5.0-preview13/FieldLab-Examples-3.5.0-preview13.zip) · [한국어 사용법](https://github.com/gamja-a11y/FieldLab/releases/download/v3.5.0-preview13/FieldLab_Guide_KO.txt) · [SHA-256](https://github.com/gamja-a11y/FieldLab/releases/download/v3.5.0-preview13/SHA256SUMS.txt) · [사용법과 검증 결과](docs/P13.md)
