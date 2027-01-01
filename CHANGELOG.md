@@ -1,5 +1,16 @@
 # FieldLab Pro
 
+## 3.5.0 Preview 16
+
+### Resolved
+
+- Fixed 23 stale release labels in the desktop UI, translated guides and result headings. Preview 15 showed Preview 13 in some windows.
+- F6 reports absolute field error when the reference RMS is at or below 1e−12. Relative error is blank in CSV and null in JSON. A zero total weight still fails validation.
+
+### Known limitations
+
+The near-zero convention is expressed in the selected field units. The correction does not establish a continuum error bound.
+
 ## 3.5.0 Preview 15
 
 ### Added

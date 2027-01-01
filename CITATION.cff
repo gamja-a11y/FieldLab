@@ -4,7 +4,7 @@ type: software
 authors:
   - name: "gamja-a11y"
 title: "FieldLab Pro"
-version: "3.5.0-preview15"
+version: "3.5.0-preview16"
 date-released: "2027-01-01"
-url: "https://github.com/gamja-a11y/FieldLab/releases/tag/v3.5.0-preview15"
+url: "https://github.com/gamja-a11y/FieldLab/releases/tag/v3.5.0-preview16"
 repository: "https://github.com/gamja-a11y/FieldLab"

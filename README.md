@@ -1,12 +1,18 @@
 # FieldLab Pro 3.4.0 · 안정 버전
 
-**English** · [Stable 3.4.0](https://github.com/gamja-a11y/FieldLab/releases/tag/v3.4.0) | [Preview 15](docs/P15.md) adds F6 JSON and log–log plots. The 2D vacuum control reached order 2.00447 at 32–64 PPW. An archived 3D aperture study reached 1.900 at 50–100 PPW. All 44 corrected Meep comparisons met the joint error and symmetry screen.
+**English** · [Stable 3.4.0](https://github.com/gamja-a11y/FieldLab/releases/tag/v3.4.0) | [Preview 16](docs/P16.md) fixes stale version labels and supports absolute error against dark reference fields. [Preview 15](docs/P15.md) adds F6 JSON and log–log plots. The 2D vacuum control reached order 2.00447 at 32–64 PPW. An archived 3D aperture study reached 1.900 at 50–100 PPW. All 44 corrected Meep comparisons met the joint error and symmetry screen.
 
 Windows용 2D·3D 전자기장 시뮬레이터입니다. 도체와 유전체를 배치하고 여러 파장의 빛을 동시에 입사시킨 뒤, 원하는 위치의 전기장과 자기장을 복소수로 확인할 수 있습니다.
 
 **[Windows 설치 파일 다운로드](https://github.com/gamja-a11y/FieldLab/releases/download/v3.4.0/FieldLab-Pro-Setup-3.4.0.exe)** · [예제 ZIP](https://github.com/gamja-a11y/FieldLab/releases/download/v3.4.0/FieldLab-Examples-3.4.0.zip) · [한국어 사용 설명서](FieldLab_Guide_KO.txt) · [SHA-256](https://github.com/gamja-a11y/FieldLab/releases/download/v3.4.0/SHA256SUMS.txt)
 
 Windows 10/11 x64 · .NET Framework 4.5 이상 · 한국어
+
+## [3.5.0 Preview 16 · 버전 표시 및 0 기준장 수정](https://github.com/gamja-a11y/FieldLab/releases/tag/v3.5.0-preview16)
+
+[설치 파일](https://github.com/gamja-a11y/FieldLab/releases/download/v3.5.0-preview16/FieldLab-Pro-Setup-3.5.0-preview16.exe) · [무설치 ZIP](https://github.com/gamja-a11y/FieldLab/releases/download/v3.5.0-preview16/FieldLab-Pro-Portable-3.5.0-preview16.zip) · [예제](https://github.com/gamja-a11y/FieldLab/releases/download/v3.5.0-preview16/FieldLab-Examples-3.5.0-preview16.zip) · [변경 안내](docs/P16.md) · [SHA-256](https://github.com/gamja-a11y/FieldLab/releases/download/v3.5.0-preview16/SHA256SUMS.txt)
+
+6개 언어의 창 제목과 도움말 표기를 바로잡았습니다. F6에서 0에 가까운 기준장의 절대 RMS를 계산하고 상대 오차는 비워 둡니다.
 
 ## [3.5.0 Preview 15 · 격자 수렴 보고서](https://github.com/gamja-a11y/FieldLab/releases/tag/v3.5.0-preview15)
 
