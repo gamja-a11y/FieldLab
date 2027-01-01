@@ -1,10 +1,23 @@
 # FieldLab Pro 3.4.0 · 안정 버전
 
+**English** · [Stable 3.4.0](https://github.com/gamja-a11y/FieldLab/releases/tag/v3.4.0) | [Preview 15](docs/P15.md) adds F6 JSON and log–log plots. The 2D vacuum control reached order 2.00447 at 32–64 PPW. An archived 3D aperture study reached 1.900 at 50–100 PPW. All 44 corrected Meep comparisons met the joint error and symmetry screen.
+
 Windows용 2D·3D 전자기장 시뮬레이터입니다. 도체와 유전체를 배치하고 여러 파장의 빛을 동시에 입사시킨 뒤, 원하는 위치의 전기장과 자기장을 복소수로 확인할 수 있습니다.
 
 **[Windows 설치 파일 다운로드](https://github.com/gamja-a11y/FieldLab/releases/download/v3.4.0/FieldLab-Pro-Setup-3.4.0.exe)** · [예제 ZIP](https://github.com/gamja-a11y/FieldLab/releases/download/v3.4.0/FieldLab-Examples-3.4.0.zip) · [한국어 사용 설명서](FieldLab_Guide_KO.txt) · [SHA-256](https://github.com/gamja-a11y/FieldLab/releases/download/v3.4.0/SHA256SUMS.txt)
 
 Windows 10/11 x64 · .NET Framework 4.5 이상 · 한국어
+
+## [3.5.0 Preview 15 · 격자 수렴 보고서](https://github.com/gamja-a11y/FieldLab/releases/tag/v3.5.0-preview15)
+
+[설치 파일](https://github.com/gamja-a11y/FieldLab/releases/download/v3.5.0-preview15/FieldLab-Pro-Setup-3.5.0-preview15.exe) · [무설치 ZIP](https://github.com/gamja-a11y/FieldLab/releases/download/v3.5.0-preview15/FieldLab-Pro-Portable-3.5.0-preview15.zip) · [예제](https://github.com/gamja-a11y/FieldLab/releases/download/v3.5.0-preview15/FieldLab-Examples-3.5.0-preview15.zip) · [사용법과 검증표](docs/P15.md) · [SHA-256](https://github.com/gamja-a11y/FieldLab/releases/download/v3.5.0-preview15/SHA256SUMS.txt)
+
+F6 기준장 비교에서 첫 격자부터 오차와 실행 정보를 JSON으로 저장하고 로그–로그 그래프를 만들 수 있습니다. F10에서도 두 파일을 자동으로 저장합니다.
+
+[44건 비교표](https://github.com/gamja-a11y/FieldLab/releases/download/v3.5.0-preview15/Meep44-P15.csv) · [격자별 수치](https://github.com/gamja-a11y/FieldLab/releases/download/v3.5.0-preview15/Aperture-P15.csv) · [전체 JSON](https://github.com/gamja-a11y/FieldLab/releases/download/v3.5.0-preview15/Benchmarks-P15.json) · [변경 이력과 한계](CHANGELOG.md) · [인용 정보](CITATION.cff)
+
+<details>
+<summary>이전 미리보기 및 사용 안내 · Earlier releases and guides</summary>
 
 ## [3.5.0 Preview 14 · 고해상도 수렴 시험과 기준장 오차 범위](https://github.com/gamja-a11y/FieldLab/releases/tag/v3.5.0-preview14)
 
@@ -182,3 +195,5 @@ F9 → 격자 확인 → 연구 도구 → 연구 열기에서 Examples34/Resear
 - 정량 분석에 사용하기 전에 격자 간격, 계산 시간과 외곽 흡수층 두께에 따른 수렴을 확인하세요. Windows 실기 설치 및 조작 검증은 아직 진행하지 않았습니다.
 
 이 저장소에는 설치 파일, 사용 설명서와 예제를 배포합니다. 소스 코드는 공개하지 않습니다.
+
+</details>

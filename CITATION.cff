@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "Please cite this release if you use FieldLab Pro in your research."
+type: software
+authors:
+  - name: "gamja-a11y"
+title: "FieldLab Pro"
+version: "3.5.0-preview15"
+date-released: "2027-01-01"
+url: "https://github.com/gamja-a11y/FieldLab/releases/tag/v3.5.0-preview15"
+repository: "https://github.com/gamja-a11y/FieldLab"
